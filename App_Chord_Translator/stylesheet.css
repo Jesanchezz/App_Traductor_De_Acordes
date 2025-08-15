@@ -1,0 +1,141 @@
+*{
+    margin: px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html, body{
+    font-family: 'Arial', sans-serif;
+    background-color: #1b1b32;
+    color: #ffffff;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #f0f0f0;
+}
+
+
+label {
+    margin-bottom: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.chord-input{
+    margin-bottom: 20px;
+    padding: 15px;
+    width: 200px;
+    height: 40px;
+    border-radius: 15px;
+    font-size: 16px;
+}
+
+#tuning-select{
+    margin-bottom: 20px;
+    width: 200px;
+    height: 40px;
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#translate-button{
+    margin-top: 20px;
+    background-color: rgb(196, 96, 3);
+    color: white;
+    border-radius: 20px;
+    width: 150px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#add-chord{
+    cursor:pointer;
+    user-select: none;
+    margin-top: 10px;
+    color: #f0f0f0;
+    font-size: 20px;
+}
+
+#chord-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+#container-result{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#loading-message {
+    display: none;
+    position: fixed;
+    height: 220px;
+    width: 350px;
+    padding-top: 60px;
+    text-align: center;
+    margin-top: 20px;
+    color: #070121;
+    background-color: #d65d07;
+    font-size: 22px;
+    font-weight: bold;
+    z-index: 1000;
+    top: 50%;
+    left: 50%;
+    transform:translate(-50%, -50%);
+    border-radius: 15px;
+    box-shadow: 0 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+#result{
+    text-align: center;
+    margin-top: 20px;
+    background-color:#B8D433;
+    width: 60%;
+    border-radius: 12px;
+    color: #070121;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  25%  { transform: translateY(-30px); }
+  50%  { transform: translateY(0); }
+  75%  { transform: translateY(30px); }
+  100% { transform: translateY(0); }
+
+}
+
+.bounce-content {
+    animation: bounce 2.5s ease-in-out infinite;
+}
+
+
+#add-chord:hover{
+    color: #8faed4;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#translate-button:hover{
+    background-color: rgb(40, 172, 4);
+}
